@@ -1,0 +1,13 @@
+[theme]
+base = "light"
+
+# Clean white background
+backgroundColor = "#f8f9fc"
+secondaryBackgroundColor = "#ffffff"
+
+# Gold/navy accent
+primaryColor = "#c9a84c"
+
+# Text
+textColor = "#1a1f2e"
+font = "sans serif"
