@@ -307,11 +307,3 @@ def _load_records(storage: BlobStorageClient) -> list[dict]:
         st.error(f"Could not load records: {e}")
         return []
 
-    if "insights" in record:
-        st.divider()
-        st.subheader("Generated Insights")
-        insights = record["insights"]
-        st.write("**Executive Summary**")
-        st.info(insights.get("executive_summary", ""))
-        st.write("**Trend Commentary**")
-        st.write(insights.get("trend_commentary", ""))

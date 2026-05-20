@@ -70,7 +70,7 @@ def compute_changes(df: pd.DataFrame) -> pd.DataFrame:
 
     for m in TRACKED_METRICS:
         if m in df.columns:
-            df[f"{m}_qoq_pct"] = df[m].pct_change() * 100
+            df[f"{m}_qoq_pct"] = df[m].pct_change(fill_method=None) * 100
     return df
 
 
